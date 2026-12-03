@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Anak Panah Kopi</title>
+
+    <!--icon-->
+    <script src="https://unpkg.com/feather-icons"></script>
+
+    <link rel="stylesheet" href="landingpage.css" />
+  </head>
+  <body>
+    <!--navbar-->
+    <nav class="navbar">
+      <div class="logo">
+        <img
+          src="Outlet - Anak Panah Kopi_files/apklogonew.webp"
+          alt="logo apk"
+        />
+      </div>
+      <div class="navbar-nav">
+        <a href="home.html">Home</a>
+        <a href="#about">About</a>
+        <a href="menu.html">Menu</a>
+        <a href="outlet.html">Outlet</a>
+      </div>
+
+      <div class="navbar-icon">
+        <a href="#" id="hamburgermenu"><i data-feather="menu"></i></a>
+      </div>
+    </nav>
+
+    <!--about-->
+    <section id="about" class="about">
+      <h3>HUBUNGI KAMI</h3>
+      <h1>GET IN TOUCH</h1>
+      <hr />
+
+      <div class="row">
+        <!--sblh kiri-->
+        <div class="content">
+          <h2>Kantor Pusat & Support</h2>
+          <div class="iconlokasi">
+            <a href="#" class="icon-lokasi"><i data-feather="map-pin"></i></a>
+            <div class="teks-lokasi">
+              <h5>LOKASI UTAMA</h5>
+              <p>
+                Jl. Gajahmada No.91, Miroto, Kec. Semarang Tengah, Kota
+                Semarang, Jawa Tengah 50134
+              </p>
+            </div>
+          </div>
+          <div class="iconlokasi">
+            <a href="#" class="icon-lokasi"><i data-feather="mail"></i></a>
+            <div class="teks-lokasi">
+              <h4>EMAIL RESMI</h4>
+              <p>info@anakpanahkopi.com</p>
+            </div>
+          </div>
+          <div class="sosial-media">
+            <h4>IKUTI PERJALANAN KAMI</h4>
+            <div class="sosial-link">
+              <a href="https://www.instagram.com/anakpanahplus.pekalongan/" target="_blank" rel="nooper noreferrer">Instagram</a>
+              <a href="https://www.tiktok.com/@apkpluspekalongan" target="_blank">Tik tok</a>
+            </div>
+          </div>
+        </div>
+        <!--bagian kanan-->
+        
+        <div class="form-kritik">
+          <h2>Kritik & Saran<h2> 
+<form>
+  <label for="nama">NAMA</label>
+  <input type="text" id="nama" placeholder="Masukkkan nama" required>
+
+  <label for="email">EMAIL</label>
+  <input type="email" id="email" placeholder="Masukkkan email" required>
+
+  <label for="pesan">PESAN</label>
+  <textarea id="pesan" placeholder="Tulis pesan kamu.."></textarea>
+
+  <label for="lampiran">LAMPIRAN (FOTO / VIDEO) *OPSIONAL</label>
+  <input type="file" id="lampiran" accept="image/*,video/*">
+
+  <button type="submit">KIRIM PESAN</button>
+</form>
+</div>
+
+    <!--icon-->
+    <script>
+      feather.replace();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,720 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Plus - Pekalongan Menu - Anak Panah Kopi</title>
+
+    <!--icon-->
+    <script src="https://unpkg.com/feather-icons"></script>
+
+    <link rel="stylesheet" href="landingpage.css" />
+  </head>
+  <body>
+    <!--navbar-->
+    <nav class="navbar">
+      <div class="logo">
+        <img
+          src="Outlet - Anak Panah Kopi_files/apklogonew.webp"
+          alt="logo apk"
+        />
+      </div>
+      <div class="navbar-nav">
+        <a href="home.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="#menu">Menu</a>
+        <a href="outlet.html">Outlet</a>
+      </div>
+
+      <div class="navbar-icon">
+        <a href="#" id="hamburgermenu"><i data-feather="menu"></i></a>
+      </div>
+    </nav>
+
+    <!--menu-->
+    <section class="menu-outlet">
+      <p class="judul-kecil">OUTLET SELECTION & MENU</p>
+      <h2><span>APK</span>PLUS - PEKALONGAN</h2>
+      <div class="outlet">
+        <p>Lokasi Anda: Mencari lokasi...</p>
+        <div>
+          <label>PILIH OUTLET:</label>
+          <select>
+            <option>Plus - Pekalongan (Pekalongan)</option>
+            <option>Plus - Gajahmada (Semarang)</option>
+            <option>Bizz - Hasanudin (Semarang)</option>
+            <option>Biz - Puri (Semarang)</option>
+            <option>Dipohub - Universitas Diponegoro (Semarang)</option>
+          </select>
+        </div>
+      </div>
+      <div class="banner">
+        <img
+          src="Plus - Gajahmada Menu - Anak Panah Kopi_files/6D4V7pk0rA.webp"
+          id="foto"
+        />
+        <div class="teks">
+          <h3 id="judul">MENU PALING APPROVED!</h3>
+          <p id="deskripsi">
+            Bukan rahasia lagi kalau menu ini yang paling dicari. Kombinasi rasa
+            yang proper buat melengkapi hari-hari kamu.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <div class="menu-page">
+      <div class="category-menu">
+        <a href="#signature">APK+ SIGNATURE</a>
+        <a href="#classic">CLASSIC COFFE</a>
+        <a href="#kopisusu">ES KOPI SUSU</a>
+        <a href="#creamysweet">CREAM & SWEET</a>
+        <a href="#refeshment">REFRESHMENT HARMONY</a>
+        <a href="#fuffybliss">FLUFFY BLISS</a>
+        <a href="#litebites">LITE BITES</a>
+        <a href="#crafted">CRAFTED TOASTS</a>
+        <a href="#morningplates">MORNING PLATES</a>
+        <a href="#heritage">HERITAGE BEEF</a>
+        <a href="#burger">BURGER & BEYOND</a>
+        <a href="#pasta">PASTA AFFECTION</a>
+        <a href="#artisan">ARTISAN NOODLES</a>
+        <a href="#signaturepizza">SIGNATURE PIZZA</a>
+        <a href="#poultry">POULTRY PICKS</a>
+        <a href="#comfort">COMFORT BOWLS</a>
+        <a href="#freshgreens">FRESH GREENS & BOWLS</a>
+      </div>
+
+      <section class="product-section" id="signature">
+        <h2>APK+ SIGNATURE</h2>
+        <hr />
+        <div class="product-container">
+          <div class="product-card">
+            <span class="product-label">COLD</span>
+            <img src="apk signature.jpg.jpeg" alt="avocado coffe" />
+            <h3>AVOCADO COFFE</h3>
+            <p>Rp.45.000</p>
+            <button onclick="bukaDetail('avocado')">DETAIL</button>
+          </div>
+          <div class="product-card">
+            <span class="product-label">COLD</span>
+            <img src="apk signature2.jpg.jpeg" alt="hansel & gretel" />
+            <h3>HANSEL & GRETEL</h3>
+            <p>Rp.43.000</p>
+            <button onclick="bukaDetail('hansel')">DETAIL</button>
+          </div>
+          <div class="product-card">
+            <span class="product-label">COLD</span>
+            <img src="apk signature3.jpg.jpeg" alt="choco presso" />
+            <h3>CHOCO PRESSO</h3>
+            <p>Rp.43.000</p>
+            <button onclick="bukaDetail('chocop')">DETAIL</button>
+          </div>
+          <div class="product-card">
+            <span class="product-label">COLD</span>
+            <img src="apk signature4.jpg" alt="salted caramel affogato" />
+            <h3>SALTED CARAMEL AFFOGATO</h3>
+            <p>Rp.40.000</p>
+            <button onclick="bukaDetail('saltedCaramel')">DETAIL</button>
+          </div>
+          <div class="product-card">
+            <span class="product-label">COLD</span>
+            <img src="apk signature5.jpg" alt="choco orange" />
+            <h3>CHOCO ORANGE</h3>
+            <p>Rp.35.000</p>
+            <button onclick="bukaDetail('chocoor')">DETAIL</button>
+          </div>
+        </div>
+      </section>
+
+      <div class="detail-popup" id="detailPopup">
+        <div class="detail-content">
+          <img id="detailGambar" src="apk signature.jpg.jpeg" alt="Menu" />
+          <h2 id="detailNama">AVOCADO COFFE</h2>
+          <h3 id="detailHarga">Rp.45.000</h3>
+          <hr />
+          <h4>DESCRIPTION</h4>
+          <p id="detailDeskripsi">
+            Paduan creamy alpukat dan espresso dengan toping ice cream vanilla.
+          </p>
+          <button onclick="tutupDetail()">TUTUP DETAIL</button>
+        </div>
+      </div>
+
+      <section class="product-section" id="classic">
+        <h2>CLASSIC COFFE</h2>
+        <hr />
+        <div class="product-container">
+          <div class="product-card">
+            <span class="product-label">HOT/COLD</span>
+            <img src="classic coffe.jpg" alt="americano" />
+            <h3>AMERICANO</h3>
+            <p>Rp.25.000</p>
+            <button onclick="bukaDetail('americano')">DETAIL</button>
+          </div>
+          <div class="product-card">
+            <span class="product-label">HOT</span>
+            <img src="classic coffe2.jpg" alt="magic" />
+            <h3>MAGIC</h3>
+            <p>Rp.28.000</p>
+            <button onclick="bukaDetail('magic')">DETAIL</button>
+          </div>
+          <div class="product-card">
+            <span class="product-label">HOT</span>
+            <img src="classic coffe3.jpg" alt="moochacino" />
+            <h3>MOOCHACINO</h3>
+            <p>Rp.30.000</p>
+            <button onclick="bukaDetail('moochacino')">DETAIL</button>
+          </div>
+          <div class="product-card">
+            <span class="product-label">HOT/COLD</span>
+            <img src="classic coffe4.jpg" alt="irishlatte" />
+            <h3>IRISH LATTE</h3>
+            <p>Rp.35.000</p>
+            <button onclick="bukaDetail('irishl')">DETAIL</button>
+          </div>
+        </div>
+        <div class="daftar-menu" id="daftarMenu"></div>
+      </section>
+
+      <section class="product-section" id="kopisusu">
+        <h2>ES KOPI SUSU</h2>
+        <hr />
+        <div class="product-container">
+          <div class="product-card">
+            <span class="product-label">BEST SELLER</span>
+            <img src="kopi susu.jpg" alt="komalsu" />
+            <h3>KOMALSU</h3>
+            <p>Rp.25.000</p>
+            <button onclick="bukaDetail('komalsu')">DETAIL</button>
+          </div>
+          <div class="product-card">
+            <span class="product-label">BEST SELLER</span>
+            <img src="kopi susu2.jpg" alt="komalsubanget" />
+            <h3>KOMALSU BANGET</h3>
+            <p>Rp.30.000</p>
+            <button onclick="bukaDetail('komalsubgt')">DETAIL</button>
+          </div>
+          <div class="product-card">
+            <span class="product-label">FAVORITE</span>
+            <img src="kopi susu3.jpg" alt="kopisusupandan" />
+            <h3>ES KOPI SUSU PANDAN</h3>
+            <p>Rp.30.000</p>
+            <button onclick="bukaDetail('kpsusupandan')">DETAIL</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="product-section" id="creamysweet">
+        <h2>CREAM & SWEET</h2>
+        <hr />
+        <div class="product-container">
+          <div class="product-card">
+            <span class="product-label">HOT/COLD</span>
+            <img src="cream n sweet.jpg" alt="chocorum" />
+            <h3>CHOCO RUM</h3>
+            <p>Rp.38.000</p>
+            <button onclick="bukaDetail('rum')">DETAIL</button>
+          </div>
+          <div class="product-card">
+            <span class="product-label">HOT/COLD</span>
+            <img src="cream n sweet2.jpg" alt="redvelvet" />
+            <h3>RED VELVET</h3>
+            <p>Rp.35.000</p>
+            <button onclick="bukaDetail('redvel')">DETAIL</button>
+          </div>
+          <div class="product-card">
+            <span class="product-label">HOT/COLD</span>
+            <img src="cream n sweet3.jpg" alt="matchalatte" />
+            <h3>MATCHA LATTE</h3>
+            <p>Rp.35.000</p>
+            <button onclick="bukaDetail('matcha')">DETAIL</button>
+          </div>
+          <div class="product-card">
+            <span class="product-label">HOT/COLD</span>
+            <img src="cream n sweet4.jpg" alt="chocolatte" />
+            <h3>CHOCOLATTE</h3>
+            <p>Rp.35.000</p>
+            <button onclick="bukaDetail('choolatte')">DETAIL</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="product-section" id="refeshment">
+        <h2>REFRESHMENT HARMONY</h2>
+        <hr />
+        <div class="product-container">
+          <div class="product-card">
+            <span class="product-label">COLD</span>
+            <img
+              src="Plus - Gajahmada Menu - Anak Panah Kopi_files/01KQCDTVWW42Q80FTZKSYS0YZV.webp"
+              alt="amarenachoir"
+            />
+            <h3>AMARENA CHOIR</h3>
+            <p>Rp.30.000</p>
+            <button onclick="bukaDetail('amarena')">DETAIL</button>
+          </div>
+          <div class="product-card">
+            <span class="product-label">COLD</span>
+            <img
+              src="Plus - Gajahmada Menu - Anak Panah Kopi_files/01KQCDVM3GVKWJ2PRHFH121CXA.webp"
+              alt="marigold"
+            />
+            <h3>MARIGOLD</h3>
+            <p>Rp.30.000</p>
+            <button onclick="bukaDetail('marigold')">DETAIL</button>
+          </div>
+          <div class="product-card">
+            <span class="product-label">COLD</span>
+            <img
+              src="Plus - Gajahmada Menu - Anak Panah Kopi_files/01KQCDWART8NCEKD1W1BYEMKZD.webp"
+              alt="scarlet"
+            />
+            <h3>SCARLET</h3>
+            <p>Rp.30.000</p>
+            <button onclick="bukaDetail('scarlet')">DETAIL</button>
+          </div>
+          <div class="product-card">
+            <span class="product-label">COLD</span>
+            <img
+              src="Plus - Gajahmada Menu - Anak Panah Kopi_files/01KQCDWY2MKRWTJ5ES64E4BXHR.webp"
+              alt="lycheetea"
+            />
+            <h3>LYCHEE TEA</h3>
+            <p>Rp.30.000</p>
+            <button onclick="bukaDetail('lychee')">DETAIL</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="product-section" id="fuffybliss">
+        <h2>FLUFFY BLISS</h2>
+        <hr />
+        <div class="product-container">
+          <div class="product-card">
+            <span class="product-label">COLD, RECOMMENDED</span>
+            <img
+              src="Plus - Gajahmada Menu - Anak Panah Kopi_files/FLUFFY.webp"
+              alt="matcha berry cream"
+            />
+            <h3>MATCHA BERRY CREAM</h3>
+            <p>Rp.45.000</p>
+            <button onclick="bukaDetail('matchaberry')">DETAIL</button>
+          </div>
+          <div class="product-card">
+            <span class="product-label">COLD</span>
+            <img
+              src="Plus - Gajahmada Menu - Anak Panah Kopi_files/FLUFFY2.webp"
+              alt="butter cloud latte"
+            />
+            <h3>BUTTER CLOUD LATTE</h3>
+            <p>Rp.45.000</p>
+            <button onclick="bukaDetail('buttercloud')">DETAIL</button>
+          </div>
+          <div class="product-card">
+            <span class="product-label">COLD</span>
+            <img
+              src="Plus - Gajahmada Menu - Anak Panah Kopi_files/FLUFFY3.webp"
+              alt="rv chewy"
+            />
+            <h3>RV CHEWY</h3>
+            <p>Rp.45.000</p>
+            <button onclick="bukaDetail('rv')">DETAIL</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="product-section" id="litebites">
+        <h2>LITE BITES</h2>
+        <hr />
+        <div class="product-container">
+          <div class="product-card">
+            <span class="product-label">REKOMENDASI</span>
+            <img
+              src="Plus - Gajahmada Menu - Anak Panah Kopi_files/LITE.webp"
+              alt="chicken drumstick"
+            />
+            <h3>CHICKEN DRUMSTICK</h3>
+            <p>Rp.45.000</p>
+            <button onclick="bukaDetail('chicken')">DETAIL</button>
+          </div>
+          <div class="product-card">
+            <img
+              src="Plus - Gajahmada Menu - Anak Panah Kopi_files/LITE2.webp"
+              alt="noachos cheese"
+            />
+            <h3>NACHOS CHEESE</h3>
+            <p>Rp.35.000</p>
+            <button onclick="bukaDetail('nachos')">DETAIL</button>
+          </div>
+          <div class="product-card">
+            <img
+              src="Plus - Gajahmada Menu - Anak Panah Kopi_files/LITE3.webp"
+              alt="cassava fries"
+            />
+            <h3>CASSAVA FRIES</h3>
+            <p>Rp.28.000</p>
+            <button onclick="bukaDetail('cassava')">DETAIL</button>
+          </div>
+          <div class="product-card">
+            <img
+              src="Plus - Gajahmada Menu - Anak Panah Kopi_files/LITE5.webp"
+              alt="friench fries"
+            />
+            <h3>FRIENCH FRIES</h3>
+            <p>Rp.25.000</p>
+            <button onclick="bukaDetail('friench')">DETAIL</button>
+          </div>
+          <div class="product-card">
+            <img
+              src="Plus - Gajahmada Menu - Anak Panah Kopi_files/LITE6.webp"
+              alt="bbq corn ribs"
+            />
+            <h3>BBQ CORN RIBS</h3>
+            <p>Rp.23.000</p>
+            <button onclick="bukaDetail('corn')">DETAIL</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="product-section" id="heritage">
+        <h2>HERITAGE BEEF</h2>
+        <hr />
+        <div class="product-container">
+          <div class="product-card">
+            <img
+              src="Plus - Gajahmada Menu - Anak Panah Kopi_files/BEEF.webp"
+              alt="apk hamburg omurice"
+            />
+            <h3>APK HAMBURG OMURICE</h3>
+            <p>Rp.55.000</p>
+            <button onclick="bukaDetail('hamburg')">DETAIL</button>
+          </div>
+          <div class="product-card">
+            <img
+              src="Plus - Gajahmada Menu - Anak Panah Kopi_files/BEEF2.webp"
+              alt="beef balado kemangi"
+            />
+            <h3>BEEF BALADO KEMANGI</h3>
+            <p>Rp.48.000</p>
+            <button onclick="bukaDetail('kemangi')">DETAIL</button>
+          </div>
+          <div class="product-card">
+            <img
+              src="Plus - Gajahmada Menu - Anak Panah Kopi_files/BEEF3.webp"
+              alt="loco moco"
+            />
+            <h3>LOCO MOCO</h3>
+            <p>Rp.48.000</p>
+            <button onclick="bukaDetail('loco')">DETAIL</button>
+          </div>
+          <div class="product-card">
+            <img
+              src="Plus - Gajahmada Menu - Anak Panah Kopi_files/BEEF4.webp"
+              alt="soto betawi"
+            />
+            <h3>SOTO BETAWI</h3>
+            <p>Rp.50.000</p>
+            <button onclick="bukaDetail('soto')">DETAIL</button>
+          </div>
+          <div class="product-card">
+            <img
+              src="Plus - Gajahmada Menu - Anak Panah Kopi_files/BEEF5.webp"
+              alt="asem-asem daging"
+            />
+            <h3>ASEM-ASEM DAGING</h3>
+            <p>Rp.50.000</p>
+            <button onclick="bukaDetail('daging')">DETAIL</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="product-section" id="burger">
+        <h2>BURGER & BEYOND</h2>
+        <hr />
+        <div class="product-container">
+          <div class="product-card">
+            <span class="product-label">PEDAS</span>
+            <img
+              src="Plus - Gajahmada Menu - Anak Panah Kopi_files/BURGER.webp"
+              alt="apk chicken nashville"
+            />
+            <h3>APK CHICKEN NASHVILLE</h3>
+            <p>Rp.40.000</p>
+            <button onclick="bukaDetail('nashville')">DETAIL</button>
+          </div>
+          <div class="product-card">
+            <span class="product-label">REKOMENDASI</span>
+            <img
+              src="Plus - Gajahmada Menu - Anak Panah Kopi_files/BURGER2.webp"
+              alt="apk cheese burger"
+            />
+            <h3>APK CHEESE BURGER</h3>
+            <p>Rp.53.000</p>
+            <button onclick="bukaDetail('cheesebg')">DETAIL</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="product-section" id="pasta">
+        <h2>PASTA AFFECTION</h2>
+        <hr />
+        <div class="product-container">
+          <div class="product-card">
+            <span class="product-label">SPICY</span>
+            <img
+              src="Plus - Gajahmada Menu - Anak Panah Kopi_files/PASTA.webp"
+              alt="aglio e olio"
+            />
+            <h3>AGLIO E OLIO</h3>
+            <p>Rp.35.000</p>
+            <button onclick="bukaDetail('aglio')">DETAIL</button>
+          </div>
+          <div class="product-card">
+            <img
+              src="Plus - Gajahmada Menu - Anak Panah Kopi_files/PASTA2.webp"
+              alt="baked pasta"
+            />
+            <h3>BAKED PASTA</h3>
+            <p>Rp.38.000</p>
+            <button onclick="bukaDetail('pasta')">DETAIL</button>
+          </div>
+          <div class="product-card">
+            <span class="product-label">BEST SELLER</span>
+            <img
+              src="Plus - Gajahmada Menu - Anak Panah Kopi_files/PASTA3.webp"
+              alt="fettucine carbonara"
+            />
+            <h3>FETTUCINE CARBONARA</h3>
+            <p>Rp.43.000</p>
+            <button onclick="bukaDetail('carbonara')">DETAIL</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="product-section" id="artisan">
+        <h2>ARTISAN NOODLE</h2>
+        <hr />
+        <div class="product-container">
+          <div class="product-card">
+            <span class="product-label">SPICY,BEST SELLER</span>
+            <img
+              src="Plus - Gajahmada Menu - Anak Panah Kopi_files/MIE.webp"
+              alt="mee telur goreng sambal matah"
+            />
+            <h3>MEE TELUR GORENG SAMBAL MATAH</h3>
+            <p>Rp.25.000</p>
+            <button onclick="bukaDetail('matah')">DETAIL</button>
+          </div>
+          <div class="product-card">
+            <span class="product-label">SPICY,REKOMENDASI</span>
+            <img
+              src="Plus - Gajahmada Menu - Anak Panah Kopi_files/MIE2.webp"
+              alt="mee ayam goreng chili oil"
+            />
+            <h3>MEE AYAM GORENG CHILI OIL</h3>
+            <p>Rp.28.000</p>
+            <button onclick="bukaDetail('chilio')">DETAIL</button>
+          </div>
+          <div class="product-card">
+            <img
+              src="Plus - Gajahmada Menu - Anak Panah Kopi_files/MIE3.webp"
+              alt="mee kuah keju"
+            />
+            <h3>MEE KUAH KEJU</h3>
+            <p>Rp.25.000</p>
+            <button onclick="bukaDetail('keju')">DETAIL</button>
+          </div>
+          <div class="product-card">
+            <span class="product-label">SPICY</span>
+            <img
+              src="Plus - Gajahmada Menu - Anak Panah Kopi_files/MIE4.webp"
+              alt="mee tom yum"
+            />
+            <h3>MEE TOM YUM</h3>
+            <p>Rp.28.000</p>
+            <button onclick="bukaDetail('tomy')">DETAIL</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="product-section" id="signaturepizza">
+        <h2>SIGNATURE PIZZA</h2>
+        <hr />
+        <div class="product-container">
+          <div class="product-card">
+            <img
+              src="Plus - Gajahmada Menu - Anak Panah Kopi_files/PIZZA.webp"
+              alt="blackpapper pizza"
+            />
+            <h3>BLACKPAPPER PIZZA</h3>
+            <p>Rp.58.000</p>
+            <button onclick="bukaDetail('blackpapper')">DETAIL</button>
+          </div>
+          <div class="product-card">
+            <img
+              src="Plus - Gajahmada Menu - Anak Panah Kopi_files/PIZZA2.webp"
+              alt="margherita"
+            />
+            <h3>MARGHERITA</h3>
+            <p>Rp.50.000</p>
+            <button onclick="bukaDetail('margherita')">DETAIL</button>
+          </div>
+          <div class="product-card">
+            <img
+              src="Plus - Gajahmada Menu - Anak Panah Kopi_files/PIZZA3.webp"
+              alt="meat lovers"
+            />
+            <h3>MEAT LOVERS</h3>
+            <p>Rp.58.000</p>
+            <button onclick="bukaDetail('meat')">DETAIL</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="product-section" id="poultry">
+        <h2>POULTRY PICKS</h2>
+        <hr />
+        <div class="product-container">
+          <div class="product-card">
+            <img
+              src="Plus - Gajahmada Menu - Anak Panah Kopi_files/POULTRY.webp"
+              alt="roasted chicken ala africa"
+            />
+            <h3>ROASTED CHICKEN ALA AFRICA</h3>
+            <p>Rp.55.000</p>
+            <button onclick="bukaDetail('roasted')">DETAIL</button>
+          </div>
+          <div class="product-card">
+            <img
+              src="Plus - Gajahmada Menu - Anak Panah Kopi_files/POULTRY2.webp"
+              alt="nasgor ayam merah"
+            />
+            <h3>NASGOR AYAM MERAH</h3>
+            <p>Rp.42.000</p>
+            <button onclick="bukaDetail('merah')">DETAIL</button>
+          </div>
+          <div class="product-card">
+            <img
+              src="Plus - Gajahmada Menu - Anak Panah Kopi_files/POULTRY3.webp"
+              alt="katsudon"
+            />
+            <h3>KATSUDON</h3>
+            <p>Rp.40.000</p>
+            <button onclick="bukaDetail('katsudon')">DETAIL</button>
+          </div>
+          <div class="product-card">
+            <img
+              src="Plus - Gajahmada Menu - Anak Panah Kopi_files/POULTRY4.webp"
+              alt="nasgor ayam kremes sambel terasi"
+            />
+            <h3>NASGOR AYAM KREMES SAMBEL TERASI</h3>
+            <p>Rp.38.000</p>
+            <button onclick="bukaDetail('terasi')">DETAIL</button>
+          </div>
+          <div class="product-card">
+            <img
+              src="Plus - Gajahmada Menu - Anak Panah Kopi_files/POULTRY5.webp"
+              alt="chicken permegiana"
+            />
+            <h3>CHICKEN PARMEGIANA</h3>
+            <p>Rp.50.000</p>
+            <button onclick="bukaDetail('parmegiana')">DETAIL</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="product-section" id="comfort">
+        <h2>COMFORT BOWLS</h2>
+        <hr />
+        <div class="product-container">
+          <div class="product-card">
+            <img
+              src="Plus - Gajahmada Menu - Anak Panah Kopi_files/COMFORT.webp"
+              alt="ayam sambel matah nasi daun jeruk"
+            />
+            <h3>AYAM SAMBEL MATAH NASI DAUN JERUK</h3>
+            <p>Rp.38.000</p>
+            <button onclick="bukaDetail('c1')">DETAIL</button>
+          </div>
+          <div class="product-card">
+            <img
+              src="Plus - Gajahmada Menu - Anak Panah Kopi_files/COMFORT2.webp"
+              alt="nashville chickennasi daun jeruk"
+            />
+            <h3>NASHVILLE CHICKEN NASI DAUN JERUK</h3>
+            <p>Rp.38.000</p>
+            <button onclick="bukaDetail('c2')">DETAIL</button>
+          </div>
+          <div class="product-card">
+            <img
+              src="Plus - Gajahmada Menu - Anak Panah Kopi_files/COMFORT3.webp"
+              alt="ayam lada hitam nasi garlic butter"
+            />
+            <h3>AYAM LADA HITAM NASI GARLIC BUTTER</h3>
+            <p>Rp.38.000</p>
+            <button onclick="bukaDetail('c3')">DETAIL</button>
+          </div>
+          <div class="product-card">
+            <img
+              src="Plus - Gajahmada Menu - Anak Panah Kopi_files/COMFORT4.webp"
+              alt="beef marangi nasi daun jeruk"
+            />
+            <h3>BEEF MARANGI NASI DAUN JERUK</h3>
+            <p>Rp.45.000</p>
+            <button onclick="bukaDetail('c4')">DETAIL</button>
+          </div>
+          <div class="product-card">
+            <img
+              src="Plus - Gajahmada Menu - Anak Panah Kopi_files/COMFORT5.webp"
+              alt="ayam saus jamur nasi garlic butter"
+            />
+            <h3>AYAM SAUS JAMUR NASI GARLIC BUTTER</h3>
+            <p>Rp.38.000</p>
+            <button onclick="bukaDetail('c5')">DETAIL</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="product-section" id="freshgreens">
+        <h2>FRESH GREENS & BOWLS</h2>
+        <hr />
+        <div class="product-container">
+          <div class="product-card">
+            <img
+              src="Plus - Gajahmada Menu - Anak Panah Kopi_files/SALAD.webp"
+              alt="ranch salad"
+            />
+            <h3>RANCH SALAD</h3>
+            <p>Rp.30.000</p>
+            <button onclick="bukaDetail('s1')">DETAIL</button>
+          </div>
+          <div class="product-card">
+            <img
+              src="Plus - Gajahmada Menu - Anak Panah Kopi_files/SALAD2.webp"
+              alt="poke bolw salad"
+            />
+            <h3>POKE BOWL SALAD</h3>
+            <p>Rp.33.000</p>
+            <button onclick="bukaDetail('s2')">DETAIL</button>
+          </div>
+          <div class="product-card">
+            <img
+              src="Plus - Gajahmada Menu - Anak Panah Kopi_files/SALAD3.webp"
+              alt="tokyo beef salad"
+            />
+            <h3>TOKYO BEEF SALAD</h3>
+            <p>Rp.30.000</p>
+            <button onclick="bukaDetail('s3')">DETAIL</button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <script src="landingpage.js"></script>
+
+    <!--icon-->
+    <script>
+      feather.replace();
+    </script>
+  </body>
+</html>
